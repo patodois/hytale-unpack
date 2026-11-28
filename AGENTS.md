@@ -49,11 +49,13 @@ Its targets are `aarch64-apple-darwin`, `x86_64-apple-darwin`, `x86_64-unknown-l
   limitation, see "What is left out" in the README).
 - `check` and `check-bridge` exit with status 1 when an entry fails and print it on a `FAILED` line;
   `check-conformance` exits with the checker's status (0, 1 or 2).
-- Keep models, textures, icons and rendered outputs outside the repository.
+- Keep models, textures, icons and rendered outputs outside the repository (README captures: see Public files).
 
 ## Public files
 
-- Never commit game files, extracted assets, renders, decompiled code or secrets.
+- Never commit game files, extracted assets, renders, decompiled code or secrets. The one exception is
+  `docs/showcase/`: a few JPEG captures of this project's own renderer, chosen by the maintainer for the README.
+  Never a capture of the game itself, never raw assets; do not add to it without the maintainer's decision.
 - The public-tree gate needs Python 3.9+ and Git; run it from the repository root:
   `python3 tools/check_public_tree.py` (checks Git's index, including staged new files).
 - CI checks committed changes with `python3 tools/check_public_tree.py --range BASE..HEAD`.

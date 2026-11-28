@@ -2,6 +2,7 @@
 .github/workflows/ci.yml
 .github/workflows/release.yml
 .gitignore
+.public-tree-allow
 .public-tree.cfg
 AGENTS.md
 Cargo.lock
@@ -11,6 +12,7 @@ LICENSE-APACHE
 LICENSE-MIT
 README.md
 RELEASE-KEY.pem
+docs/title.png
 packaging/package.sh
 render/package.json
 render/shot.cjs
